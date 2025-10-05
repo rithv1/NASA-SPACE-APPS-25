@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RithDAR | NASA Space Apps Challenge 2025</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #85dbdd;
+      color: #1a1a1a;
+      text-align: center;
+    }
+
+    header {
+      background-color: #003366;
+      color: #ffffff;
+      padding: 25px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+
+    nav {
+      background-color: #4dcbd0;
+      padding: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      display: inline-block;
+      margin-right: 15px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    #mysidenav a {
+      position: absolute;
+      left: -110px;
+      transition: 0.3s;
+      padding: 15px;
+      width: 140px;
+      text-decoration: none;
+      font-size: 16px;
+      color: white;
+      background-color: #4dcbd0;
+      border-radius: 0 5px 5px 0;
+    }
+
+    #mysidenav a:hover {
+      left: 0;
+    }
+
+    #docs { top: 180px; }
+    #data { top: 240px; }
+    #predict { top: 300px; }
+    #precip { top: 360px; }
+    #alerts { top: 460px; }
+    #recovery { top: 520px; }
+
+    .scrolling {
+      overflow: hidden;
+      white-space: nowrap;
+      background-color: #0397b2;
+      color: white;
+      padding: 10px;
+      font-size: 18px;
+      animation: scroll 15s linear infinite;
+    }
+
+    @keyframes scroll {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .section, .project-section, .feature-section {
+      margin: 15px auto;
+      padding: 20px;
+      border-radius: 8px;
+      width: 85%;
+    }
+
+    .section { background-color: #cfe2f3; }
+    .project-section { background-color: #0fc0df; color: #002244; }
+    .feature-section { background-color: #0077b6; color: white; }
+
+    .button {
+      background-color: #003366;
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .contact-us {
+      background-color: #00509e;
+      color: white;
+      padding: 20px;
+    }
+
+    footer {
+      background-color: #002244;
+      color: white;
+      padding: 15px;
+    }
+
+    form {
+      display: grid;
+      gap: 10px;
+      width: 80%;
+      margin: auto;
+      text-align: left;
+    }
+
+    label {
+      color: #003366;
+      font-weight: bold;
+    }
+
+    textarea {
+      height: 100px;
+    }
+
+    input, textarea {
+      border: 1px solid #0077b6;
+      border-radius: 5px;
+      padding: 8px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="header">
+      <div class="logo">
+        <img src="logo.jpg" width="100" alt="RithDAR Logo">
+      </div>
+    <h1>RithDAR — Radar Meets Resilience</h1>
+    <p>NASA Space Apps Challenge 2025 | ABU DHABI</p>
+  </header>
+
+  <div class="scrolling">
+    Adaptive Earth Intelligence | Real-Time Flood Prediction | Urban Resilience
+  </div>
+
+  <div id="mysidenav">
+    <a href="https://earthdata.nasa.gov/" target="_blank" id="docs">NASA Earthdata</a>
+    <a href="https://search.asf.alaska.edu/" target="_blank" id="data">ASF SAR Data</a>
+    <a href="https://colab.research.google.com/drive/1K5ZYnvTWtZJrmDmXgtRYRNz86NA9PkWC?usp=sharing" id="predict">Prediction Model</a>
+    <a href="https://colab.research.google.com/drive/1nnNDcyrY8GsS8sSfLwJ6K3fRishmZ_me?usp=sharing" id="precip">Precipitation & Enviroment Integration</a>
+    <a href="https://colab.research.google.com/drive/1tIK97D91dovRvRvhcT7TDxu9Jknzrhlg?usp=sharing" id="alerts">Alert System</a>
+    <a href="https://colab.research.google.com/drive/1tIK97D91dovRvRvhcT7TDxu9Jknzrhlg?usp=sharing" id="recovery">Recovery Insights</a>
+  </div>
+
+
+  <section class="section">
+    <h2>Who Owns RithDAR & What Does It Mean?</h2>
+    <p>RithDAR was founded by <strong>Rithvi Gupta</strong>, who is passionate about exploring innovative solutions and practical approaches to complex problems. Inspired by the concept of SAR, Science and “Through the Radar”, I focus on overlooked insights, analysing problems in a personal/local study area, and approaching them from unique, real-world perspectives to create actionable solutions.
+    The name <strong>RithDAR</strong> combines "Rithvi" and "Radar" — symbolizing human-driven radar intelligence.  
+    It embodies precision, adaptability, and resilience — the same principles that power Earth observation technology.</p>
+  </section>
+
+  <section class="project-section">
+    <h2>About RithDAR</h2>
+    <p>RithDAR transforms NASA radar datasets (NISAR, UAVSAR, and GPM) into localized flood prediction and adaptive response systems.  
+    It fuses SAR, precipitation, and environmental datasets using AI-based models that evolve with every event — delivering real-time alerts and resilience insights to help protect communities and infrastructures.</p>
+  </section>
+
+  <section class="feature-section">
+    <h2>Core System Parameters</h2>
+    <ul style="list-style:none; padding-left:0;">
+      <li><strong>1. SAR Data Analysis</strong> — Detects surface changes and floodwater spread.</li>
+      <li><strong>2. Precipitation & Environmental Integration</strong> — Blends rainfall and urban structure data.</li>
+      <li><strong>3. AI Prediction Engine</strong> — Forecasts flood patterns and risk intensities.</li>
+      <li><strong>4. Actionable Alerts</strong> — Notifies authorities and locals in real-time.</li>
+      <li><strong>5. Recovery Insights</strong> — Supports post-disaster planning and evaluation.</li>
+      <li><strong>6. Continuous Learning</strong> — Built using NASA Earthdata APIs; models evolve transparently.</li>
+    </ul>
+  </section>
+
+  <section class="section" id="predict">
+    <h2>Feedback Form</h2>
+    <form>
+      <label>Name:</label>
+      <input type="text" required>
+      <label>Email:</label>
+      <input type="email" required>
+      <label>Message:</label>
+      <textarea required></textarea>
+      <button type="submit" class="button">Submit</button>
+    </form>
+  </section>
+
+  <section class="contact-us" id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:rithdar.team@gmail.com" style="color:white;">rithdar.team@gmail.com</a></p>
+    <p>Location: United Arab Emirates (UAE)</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Team RithDAR | Developed for NASA Space Apps Challenge</p>
+  </footer>
+</body>
+</html>
+
